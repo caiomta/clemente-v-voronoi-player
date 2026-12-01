@@ -1,3 +1,15 @@
+"""
+Grupo 1 - Equipe Clemente-V
+
+Integrantes:
+- Caio Tenório
+- Lucas de Oliveira
+- Matheus do Carmo
+- Natália Bourbon
+- Thiago Ramalho
+- Vinicius da Fonseca
+"""
+
 import networkx as nx
 
 EPS = 1e-9
@@ -88,14 +100,6 @@ def estrategia_clemente_v(grafo: nx.Graph):
         ValueError: Quando o grafo tem menos de 6 nós, ou a profundidade não está em [1,6], ou o
             índice do centro escolhido ou rótulo não são válidos, ou caso o centro já tenha sido
             escolhido anteriormente.
-
-    ## Autores
-        - Caio Tenório
-        - Lucas de Oliveira
-        - Matheus do Carmo
-        - Natália Bourbon
-        - Thiago Ramalho
-        - Vinicius da Fonseca
     """
     atualizar_cache(grafo)
     idx_para_rotulo, n = CACHE.idx_para_rotulo, CACHE.n

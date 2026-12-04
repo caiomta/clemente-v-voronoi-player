@@ -169,7 +169,7 @@ $$\max_{u} \min_{a \in \texttt{meus\\_centros}} D[u][a]$$
 
 * Caio Tenório
 * Lucas de Oliveira
-* Matheus do Carmo
+* L. Matheus
 * Natália Bourbon
 * Thiago Ramalho
 * Vinicius da Fonseca
